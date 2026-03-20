@@ -1,0 +1,18 @@
+{
+  "hitl_delivery": "inline",
+  "hitl_timeout_hours": {
+    "BLOCKING": null,
+    "IMPORTANT": 48,
+    "INFORMATIONAL": 0
+  },
+  "on_likely_fail": "complete_pipeline",
+  "batch_mode": "sequential",
+  "max_parallel_deals": 1,
+  "auto_proceed_on_informational": true,
+  "auto_proceed_on_important_after_timeout": true,
+  "important_timeout_action": "proceed_with_assumption",
+  "log_verbosity": "full",
+  "output_formats": ["md"],
+  "notify_on_completion": true,
+  "quality_check_strict": true
+}

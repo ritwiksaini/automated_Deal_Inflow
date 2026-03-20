@@ -1,0 +1,7 @@
+.DS_STORE
+env/
+.env
+Data Room Extract.pdf
+Kent_Climate_Financials.xlsx
+deal_email.txt
+__pycache__

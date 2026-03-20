@@ -1,0 +1,31 @@
+{
+  "recurring_revenue": {
+    "min_pct": 0.5,
+    "max_churn": 0.1
+  },
+  "financial_profile": {
+    "revenue_min": 3000000,
+    "revenue_max": 15000000,
+    "ebitda_min": 750000,
+    "ebitda_max": 3000000,
+    "max_ev_ebitda": 6.0,
+    "min_dscr": 1.5
+  },
+  "red_flags": {
+    "max_single_contract_pct": 0.25,
+    "max_addback_ratio": 0.3,
+    "founder_essential": "flag",
+    "customer_disputes": "flag",
+    "regulatory_exposure": "flag"
+  },
+  "geography": [
+    "UK",
+    "selective EU"
+  ],
+  "color_key": {
+    "green": "STRICTLY satisfies criterion",
+    "yellow": "MODERATELY satisfies criterion",
+    "red": "FAILS criterion / red flag triggered",
+    "black": "Data not available / not stated"
+  }
+}
